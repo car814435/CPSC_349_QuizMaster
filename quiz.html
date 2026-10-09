@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizMaster - Question</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">QuizMaster</a>
+      <nav>
+        <a href="index.html">Quit Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="quiz-meta">
+        <span>Topic: <strong>Geography</strong></span>
+        <span>Question 1 of 5</span>
+      </div>
+      <div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="5">
+        <div class="progress-bar"></div>
+      </div>
+
+      <form action="results.html" method="get">
+        <fieldset class="options">
+          <legend class="question-text">What is the capital of Australia?</legend>
+
+          <div class="option">
+            <input type="radio" id="opt-a" name="answer" value="a">
+            <label for="opt-a">Sydney</label>
+          </div>
+
+          <div class="option">
+            <input type="radio" id="opt-b" name="answer" value="b">
+            <label for="opt-b">Melbourne</label>
+          </div>
+
+          <div class="option">
+            <input type="radio" id="opt-c" name="answer" value="c">
+            <label for="opt-c">Canberra</label>
+          </div>
+
+          <div class="option">
+            <input type="radio" id="opt-d" name="answer" value="d">
+            <label for="opt-d">Perth</label>
+          </div>
+        </fieldset>
+
+        <div class="quiz-actions">
+          <a class="btn btn-secondary" href="index.html">Change Topic</a>
+          <button class="btn" type="submit">Next Question</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    QuizMaster &copy; 2026 &middot; Austin Hedge &amp; Chris Reyes &middot; CPSC 349
+  </footer>
+
+</body>
+</html>
