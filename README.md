@@ -1,1 +1,2 @@
 # CPSC_349_QuizMaster
+QuizMaster is a web application that lets users test their knowledge on different topics through short quizzes. A user can select a topic, answer a set of questions, and receive a score at the end along a list of correct / incorrect answers. The application solves the problem of quick, low-pressure self-assessment at the user's convenience. The intended users are students or just people who want to practice or learn new material.
