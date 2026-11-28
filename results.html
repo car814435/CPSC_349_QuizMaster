@@ -20,49 +20,23 @@
   <main>
     <section class="card">
 
-      <div class="score-summary">
+      <div class="score-summary" id="score-summary">
         <h1>Quiz Complete!</h1>
-        <p class="subtitle">Topic: Geography</p>
+        <p class="subtitle" id="results-topic"></p>
         <div class="score-circle">
-          <span class="score">4 / 5</span>
-          <span class="percent">80%</span>
+          <span class="score" id="score"></span>
+          <span class="percent" id="percent"></span>
         </div>
-        <p>Great job! Review your answers below.</p>
+        <p id="score-message"></p>
+        <p class="best-score" id="best-score"></p>
       </div>
 
-      <h2>Answer Review</h2>
-      <ol class="review-list">
-
-        <li class="review-item correct">
-          <p class="q">1. What is the capital of Australia?</p>
-          <p class="answer"><span class="badge">Correct</span>Your answer: Canberra</p>
-        </li>
-
-        <li class="review-item correct">
-          <p class="q">2. Which river is the longest in Africa?</p>
-          <p class="answer"><span class="badge">Correct</span>Your answer: The Nile</p>
-        </li>
-
-        <li class="review-item incorrect">
-          <p class="q">3. Which country has the largest population?</p>
-          <p class="answer"><span class="badge">Incorrect</span>Your answer: United States</p>
-          <p class="answer"><strong>Correct answer:</strong> India</p>
-        </li>
-
-        <li class="review-item correct">
-          <p class="q">4. Mount Everest is part of which mountain range?</p>
-          <p class="answer"><span class="badge">Correct</span>Your answer: The Himalayas</p>
-        </li>
-
-        <li class="review-item correct">
-          <p class="q">5. Which ocean is the largest?</p>
-          <p class="answer"><span class="badge">Correct</span>Your answer: Pacific Ocean</p>
-        </li>
-
+      <h2 id="review-heading">Answer Review</h2>
+      <ol class="review-list" id="review-list">
       </ol>
 
       <div class="results-actions">
-        <a class="btn" href="quiz.html">Restart Quiz</a>
+        <a class="btn" id="restart-btn" href="index.html">Restart Quiz</a>
         <a class="btn btn-secondary" href="index.html">Choose a New Quiz</a>
       </div>
 
@@ -73,5 +47,8 @@
     QuizMaster &copy; 2026 &middot; Austin Hedge &amp; Chris Reyes &middot; CPSC 349
   </footer>
 
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/results.js"></script>
 </body>
 </html>

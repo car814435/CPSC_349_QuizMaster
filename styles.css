@@ -134,6 +134,19 @@ h2 {
   color: var(--primary-dark);
 }
 
+.btn:disabled,
+.btn:disabled:hover {
+  opacity: 0.45;
+  cursor: not-allowed;
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-secondary:disabled,
+.btn-secondary:disabled:hover {
+  background: transparent;
+}
+
 /* ---------- Home: topic grid ---------- */
 
 .topic-grid {
@@ -180,6 +193,13 @@ h2 {
   color: var(--muted);
 }
 
+.topic-card .topic-best {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
 /* ---------- Quiz page ---------- */
 
 .quiz-meta {
@@ -200,9 +220,10 @@ h2 {
 
 .progress-bar {
   height: 100%;
-  width: 20%; /* question 1 of 5 */
+  width: 0;
   background: var(--primary);
   border-radius: 999px;
+  transition: width 0.3s ease;
 }
 
 .question-text {
@@ -274,6 +295,11 @@ h2 {
   gap: 12px;
 }
 
+.quiz-nav {
+  display: flex;
+  gap: 12px;
+}
+
 /* ---------- Results page ---------- */
 
 .score-summary {
@@ -305,6 +331,12 @@ h2 {
   font-size: 0.95rem;
   color: var(--muted);
   margin-top: 4px;
+}
+
+.best-score {
+  font-weight: 600;
+  color: var(--primary);
+  margin: 4px 0 0;
 }
 
 .review-list {
@@ -378,6 +410,7 @@ h2 {
   }
 
   .quiz-actions,
+  .quiz-nav,
   .results-actions {
     flex-direction: column;
   }
